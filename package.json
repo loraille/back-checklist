@@ -24,5 +24,8 @@
     "jest": "^28.1.1",
     "node-fetch": "2",
     "supertest": "^6.2.3"
+  },
+  "resolutions": {
+    "tar": "^8.0.0"
   }
 }
